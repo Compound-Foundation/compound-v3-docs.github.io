@@ -18,7 +18,7 @@ deployments:
     blockscan_origin: 'https://etherscan.io/'
     contracts:
       ciUSDCv3: '0x207158a267CBD2598BB3d611D8CBdEE2709F2F8C'
-      ciUSDCv3 Implementation: '0x3E0bA1B3A97BA7F97002A20C243d7c1Cec34c4E5'
+      ciUSDCv3 Implementation: '0x1D6f91b4452f74765a2e0D3ad3791C9E270bC40d'
       ciUSDCv3 Ext: '0x0eB77E9afA9655118B14BfB6E72180E7D3B21EE2'
       Configurator: '0xd61c0169e931381fb3cC4B40316805333808c1Fa'
       Configurator Implementation: '0xD6f954090a1614b29AeaD322819100bb236960C4'
@@ -51,8 +51,8 @@ deployments:
         Liquidation CF Raw: '920000000000000000'
         Liquidation Penalty: '7.00%'
         Liquidation Penalty Raw: '930000000000000000'
-        Supply Cap: '12.00K'
-        Supply Cap Raw: '12000000000000000000000'
+        Supply Cap: '18.00K'
+        Supply Cap Raw: '18000000000000000000000'
         Price Feed: '0xA2699232B341881B1Ed85d91592b7c259E029aCf'
       cbBTC:
         address: '0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf'
@@ -62,8 +62,8 @@ deployments:
         Liquidation CF Raw: '860000000000000000'
         Liquidation Penalty: '10.00%'
         Liquidation Penalty Raw: '900000000000000000'
-        Supply Cap: '150'
-        Supply Cap Raw: '15000000000'
+        Supply Cap: '225'
+        Supply Cap Raw: '22500000000'
         Price Feed: '0x50C1008722Ffa2d3170f3bA5cB9e7C0238bfa2a9'
       WBTC:
         address: '0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599'
@@ -81,7 +81,7 @@ deployments:
     blockscan_origin: 'https://etherscan.io/'
     contracts:
       cUSDCv3: '0xc3d688B66703497DAA19211EEdff47f25384cdc3'
-      cUSDCv3 Implementation: '0x63e749153BaF1838f63cA22c275370BD2B1cEB15'
+      cUSDCv3 Implementation: '0x0B07565A8ef48170e15918b251EbD95109B23255'
       cUSDCv3 Ext: '0xA70a0227028aD005F4Fc9376a82cd1462e3AAedC'
       Configurator: '0x316f9708bB98af7dA9c68C1C3b5e79039cD336E3'
       Configurator Implementation: '0xcFC1fA6b7ca982176529899D99af6473aD80DF4F'
@@ -175,14 +175,14 @@ deployments:
         Price Feed: '0x0A4F4F9E84Fc4F674F0D209f94d41FaFE5aF887D'
       tBTC:
         address: '0x18084fbA666a33d37592fA2633fD49a74DD93a88'
-        Borrow CF: '80.0%'
-        Borrow CF Raw: '800000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '85.0%'
         Liquidation CF Raw: '850000000000000000'
         Liquidation Penalty: '10.00%'
         Liquidation Penalty Raw: '900000000000000000'
-        Supply Cap: '40'
-        Supply Cap Raw: '40000000000000000000'
+        Supply Cap: '0'
+        Supply Cap Raw: '0'
         Price Feed: '0xAA9527bf3183A96fe6e55831c96dE5cd988d3484'
       weETH:
         address: '0xCd5fE23C85820F7B72D0926FC9b05b43E359b7ee'
@@ -374,7 +374,7 @@ deployments:
     blockscan_origin: 'https://etherscan.io/'
     contracts:
       cUSDTv3: '0x3Afdc9BCA9213A35503b077a6072F3D0d5AB0840'
-      cUSDTv3 Implementation: '0xAbc1195C5d34DDeBc36885a980A3009BB6f6Db9E'
+      cUSDTv3 Implementation: '0xd8E843ABa728b375Acc45E47d08F1879bF7B80B9'
       cUSDTv3 Ext: '0xe3458a0BdBd5A413d3731595C5Eb7C4CD6a14DD1'
       Configurator: '0x316f9708bB98af7dA9c68C1C3b5e79039cD336E3'
       Configurator Implementation: '0xcFC1fA6b7ca982176529899D99af6473aD80DF4F'
@@ -468,14 +468,14 @@ deployments:
         Price Feed: '0x2D09142Eae60Fd8BD454a276E95AeBdFFD05722d'
       tBTC:
         address: '0x18084fbA666a33d37592fA2633fD49a74DD93a88'
-        Borrow CF: '80.0%'
-        Borrow CF Raw: '800000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '85.0%'
         Liquidation CF Raw: '850000000000000000'
         Liquidation Penalty: '10.00%'
         Liquidation Penalty Raw: '900000000000000000'
-        Supply Cap: '73'
-        Supply Cap Raw: '73000000000000000000'
+        Supply Cap: '0'
+        Supply Cap Raw: '0'
         Price Feed: '0x7b03a016dBC36dB8e05C480192faDcdB0a06bC37'
       wUSDM:
         address: '0x57F5E098CaD7A3D1Eed53991D4d66C45C9AF7812'
@@ -634,7 +634,7 @@ deployments:
     blockscan_origin: 'https://etherscan.io/'
     contracts:
       cWETHv3: '0xA17581A9E3356d9A858b789D68B4d866e593aE94'
-      cWETHv3 Implementation: '0xb647A44d6893e5328F3E307FAdA767197daF4f51'
+      cWETHv3 Implementation: '0x2a0c96f742DBe81BAb9B13628f7F070fF1a5C8f9'
       cWETHv3 Ext: '0x16F3532e6AF45A2C51B6C77b1267cEF34A9cf3B3'
       Configurator: '0x316f9708bB98af7dA9c68C1C3b5e79039cD336E3'
       Configurator Implementation: '0xcFC1fA6b7ca982176529899D99af6473aD80DF4F'
@@ -761,8 +761,8 @@ deployments:
         Price Feed: '0x0cA9231A11c242206139A6DD8Bf532F885516F96'
       tBTC:
         address: '0x18084fbA666a33d37592fA2633fD49a74DD93a88'
-        Borrow CF: '76.0%'
-        Borrow CF Raw: '760000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '81.0%'
         Liquidation CF Raw: '810000000000000000'
         Liquidation Penalty: '10.00%'
@@ -938,7 +938,7 @@ deployments:
     blockscan_origin: 'https://optimistic.etherscan.io/'
     contracts:
       cUSDCv3: '0x2e44e174f7D53F0212823acC11C01A11d58c5bCB'
-      cUSDCv3 Implementation: '0xa3D6eE70cF0b0aEC013A364759B45A85648AA61A'
+      cUSDCv3 Implementation: '0x4917850Edb144B42e74eBb573e1F2dc6F9BfcA9B'
       cUSDCv3 Ext: '0x0d4Bd55A755134950027cE1F43190A354e648e20'
       Configurator: '0x84E93EC6170ED630f5ebD89A1AAE72d4F63f2713'
       Configurator Implementation: '0x371DB45c7ee248dAFf4Dc1FFB67A20faa0ecFE02'
@@ -1012,7 +1012,7 @@ deployments:
     blockscan_origin: 'https://optimistic.etherscan.io/'
     contracts:
       cUSDTv3: '0x995E394b8B2437aC8Ce61Ee0bC610D617962B214'
-      cUSDTv3 Implementation: '0x8c27De31D9a371A25Fc1C1A5A6Ff2B947AFc967F'
+      cUSDTv3 Implementation: '0x76f7260C40221b2D6af2d27E40664304e0B991ef'
       cUSDTv3 Ext: '0x5F5406b32ca3Da65e40978190C88B9809A95c6Ba'
       Configurator: '0x84E93EC6170ED630f5ebD89A1AAE72d4F63f2713'
       Configurator Implementation: '0x371DB45c7ee248dAFf4Dc1FFB67A20faa0ecFE02'
@@ -1086,7 +1086,7 @@ deployments:
     blockscan_origin: 'https://optimistic.etherscan.io/'
     contracts:
       cWETHv3: '0xE36A30D249f7761327fd973001A32010b521b6Fd'
-      cWETHv3 Implementation: '0x79976eAEBFcF43435e9f35dF9F28149dE75Dbf9a'
+      cWETHv3 Implementation: '0x187bda8993Fbdfe742FDF885CdE6452fc80a6F41'
       cWETHv3 Ext: '0xF3BBe5807feA997d540939Cbf138c134b11e3CF1'
       Configurator: '0x84E93EC6170ED630f5ebD89A1AAE72d4F63f2713'
       Configurator Implementation: '0x371DB45c7ee248dAFf4Dc1FFB67A20faa0ecFE02'
@@ -1234,7 +1234,7 @@ deployments:
     blockscan_origin: 'https://uniscan.xyz/'
     contracts:
       cWETHv3: '0x6C987dDE50dB1dcDd32Cd4175778C2a291978E2a'
-      cWETHv3 Implementation: '0xA8feE4A2B19C29fA96f297062BD19Ec9cC572Fa6'
+      cWETHv3 Implementation: '0x7fa6D4e4F21Eda0F91C8Db86A108DDb3bAff8703'
       cWETHv3 Ext: '0xF3BBe5807feA997d540939Cbf138c134b11e3CF1'
       Configurator: '0x8df378453Ff9dEFFa513367CDF9b3B53726303e9'
       Configurator Implementation: '0x5404872d8f2e24b230EC9B9eC64E3855F637FB93'
@@ -1307,13 +1307,13 @@ deployments:
         address: '0xc3eACf0612346366Db554C991D7858716db09f58'
         Borrow CF: '0.0%'
         Borrow CF Raw: '0'
-        Liquidation CF: '93.0%'
-        Liquidation CF Raw: '930000000000000000'
-        Liquidation Penalty: '4.00%'
-        Liquidation Penalty Raw: '960000000000000000'
+        Liquidation CF: '0.0%'
+        Liquidation CF Raw: '0'
+        Liquidation Penalty: '100.00%'
+        Liquidation Penalty Raw: '0'
         Supply Cap: '0'
         Supply Cap Raw: '0'
-        Price Feed: '0x0090A563C4832E4E519F5f054483519b1A83c8C3'
+        Price Feed: '0x3fb418B74Ec30bC3e940221F58A04e16afC6378B'
   Polygon Mainnet - USDC Base:
     tab_text: Polygon USDC
     blockscan_origin: 'https://polygonscan.com/'
@@ -1569,7 +1569,7 @@ deployments:
     blockscan_origin: 'https://mantlescan.xyz/'
     contracts:
       cUSDev3: '0x606174f62cd968d8e684c645080fa694c1D7786E'
-      cUSDev3 Implementation: '0x6e29E1542006317a7e11835F4bB4547779b356e0'
+      cUSDev3 Implementation: '0xea39D18f620dFdD9E5129618A0cC7E417Fa12E1E'
       cUSDev3 Ext: '0x63fB5e296B9e7423B9281Df31bcdB0282BbeeE25'
       Configurator: '0xb77Cd4cD000957283D8BAf53cD782ECf029cF7DB'
       Configurator Implementation: '0x3c851CbE2740747f5cE4e8894842A313e5A3aee3'
@@ -1585,10 +1585,10 @@ deployments:
         Price Feed: '0x0090A563C4832E4E519F5f054483519b1A83c8C3'
       mETH:
         address: '0xcDA86A272531e8640cD7F1a92c01839911B90bb0'
-        Borrow CF: '40.0%'
-        Borrow CF Raw: '400000000000000000'
-        Liquidation CF: '85.0%'
-        Liquidation CF Raw: '850000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
+        Liquidation CF: '0.5%'
+        Liquidation CF Raw: '5000000000000000'
         Liquidation Penalty: '10.00%'
         Liquidation Penalty Raw: '900000000000000000'
         Supply Cap: '0'
@@ -1596,10 +1596,10 @@ deployments:
         Price Feed: '0x731564585278f228FB8F93a0BF62729E24367662'
       WETH:
         address: '0xdEAddEaDdeadDEadDEADDEAddEADDEAddead1111'
-        Borrow CF: '41.0%'
-        Borrow CF Raw: '410000000000000000'
-        Liquidation CF: '87.0%'
-        Liquidation CF Raw: '870000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
+        Liquidation CF: '0.5%'
+        Liquidation CF Raw: '5000000000000000'
         Liquidation Penalty: '7.00%'
         Liquidation Penalty Raw: '930000000000000000'
         Supply Cap: '0'
@@ -1607,10 +1607,10 @@ deployments:
         Price Feed: '0xAdD81aAF528784531E888317AFcD429b00C9f1b3'
       FBTC:
         address: '0xC96dE26018A54D51c097160568752c4E3BD6C364'
-        Borrow CF: '39.0%'
-        Borrow CF Raw: '390000000000000000'
-        Liquidation CF: '83.0%'
-        Liquidation CF Raw: '830000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
+        Liquidation CF: '0.5%'
+        Liquidation CF Raw: '5000000000000000'
         Liquidation Penalty: '12.00%'
         Liquidation Penalty Raw: '880000000000000000'
         Supply Cap: '0'
@@ -1621,7 +1621,7 @@ deployments:
     blockscan_origin: 'https://basescan.org/'
     contracts:
       cAEROv3: '0x784efeB622244d2348d4F2522f8860B96fbEcE89'
-      cAEROv3 Implementation: '0x32c42397bC4B9E37061Fb1C7A8B6B55074Fe1ea0'
+      cAEROv3 Implementation: '0x15ED8aAE1d74debaD680C3E32bC4994C55e9FfB4'
       cAEROv3 Ext: '0x7E5873DD6a92802b280D8d59DEc2aa6Ce0EEB13A'
       Configurator: '0x45939657d1CA34A8FA39A924B71D28Fe8431e581'
       Configurator Implementation: '0x83E0F742cAcBE66349E3701B171eE2487a26e738'
@@ -1679,7 +1679,7 @@ deployments:
         Liquidation Penalty Raw: '750000000000000000'
         Supply Cap: '250'
         Supply Cap Raw: '25000000000'
-        Price Feed: '0x8df378453Ff9dEFFa513367CDF9b3B53726303e9'
+        Price Feed: '0x8C74B2811D2F1aD65517ADB5C65773c1E520ed2f'
   Base - USDbC Base (Bridged):
     tab_text: Base USDbC
     blockscan_origin: 'https://basescan.org/'
@@ -1727,7 +1727,7 @@ deployments:
     blockscan_origin: 'https://basescan.org/'
     contracts:
       cUSDCv3: '0xb125E6687d4313864e53df431d5425969c15Eb2F'
-      cUSDCv3 Implementation: '0xC1455ae6Df6cd808ed677F048E434E22892682a7'
+      cUSDCv3 Implementation: '0xB6ef22A5d7C3214C767b39213556e11E46fF8f3e'
       cUSDCv3 Ext: '0x0d4Bd55A755134950027cE1F43190A354e648e20'
       Configurator: '0x45939657d1CA34A8FA39A924B71D28Fe8431e581'
       Configurator Implementation: '0x83E0F742cAcBE66349E3701B171eE2487a26e738'
@@ -1788,14 +1788,14 @@ deployments:
         Price Feed: '0x8C74B2811D2F1aD65517ADB5C65773c1E520ed2f'
       tBTC:
         address: '0x236aa50979D5f3De3Bd1Eeb40E81137F22ab794b'
-        Borrow CF: '80.0%'
-        Borrow CF Raw: '800000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '85.0%'
         Liquidation CF Raw: '850000000000000000'
         Liquidation Penalty: '10.00%'
         Liquidation Penalty Raw: '900000000000000000'
-        Supply Cap: '20'
-        Supply Cap Raw: '20000000000000000000'
+        Supply Cap: '0'
+        Supply Cap Raw: '0'
         Price Feed: '0x6D75BFB5A5885f841b132198C9f0bE8c872057BF'
   Base - USDS Base:
     tab_text: Base USDS
@@ -1844,7 +1844,7 @@ deployments:
     blockscan_origin: 'https://basescan.org/'
     contracts:
       cWETHv3: '0x46e6b214b524310239732D51387075E0e70970bf'
-      cWETHv3 Implementation: '0x0d517F7759FD3F083E8B807936e9700B4E1374C2'
+      cWETHv3 Implementation: '0x0a45684A7a8700b605Ab7C64DF7611FD6E6EA1d9'
       cWETHv3 Ext: '0xF3BBe5807feA997d540939Cbf138c134b11e3CF1'
       Configurator: '0x45939657d1CA34A8FA39A924B71D28Fe8431e581'
       Configurator Implementation: '0x83E0F742cAcBE66349E3701B171eE2487a26e738'
@@ -1935,7 +1935,7 @@ deployments:
         Liquidation Penalty Raw: '950000000000000000'
         Supply Cap: '45'
         Supply Cap Raw: '4500000000'
-        Price Feed: '0xc4A9fFF2152fe11FBB40F059100ce1271a330C51'
+        Price Feed: '0xc8E4c3F58d5FC4409522503927Ecea057EbbA1fc'
       wsuperOETHb:
         address: '0x7FcD174E80f264448ebeE8c88a7C4476AAF58Ea6'
         Borrow CF: '88.0%'
@@ -2016,7 +2016,7 @@ deployments:
     blockscan_origin: 'https://arbiscan.io/'
     contracts:
       cUSDCv3: '0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf'
-      cUSDCv3 Implementation: '0x5D3DfD6B0C855DCfE2CB768bB0800D16553C758b'
+      cUSDCv3 Implementation: '0x9398741A8481787EE064293e2Da4aD795fA11b7a'
       cUSDCv3 Ext: '0x0d4Bd55A755134950027cE1F43190A354e648e20'
       Configurator: '0xb21b06D71c75973babdE35b49fFDAc3F82Ad3775'
       Configurator Implementation: '0x8495AF03fb797E2965bCB42Cb0693e1c15614798'
@@ -2121,8 +2121,8 @@ deployments:
         Price Feed: '0x5372Bcf3486D59C23F5fC85745B41F180EFFf881'
       tBTC:
         address: '0x6c84a8f1c29108F47a79964b5Fe888D4f4D0dE40'
-        Borrow CF: '80.0%'
-        Borrow CF Raw: '800000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '85.0%'
         Liquidation CF Raw: '850000000000000000'
         Liquidation Penalty: '10.00%'
@@ -2135,7 +2135,7 @@ deployments:
     blockscan_origin: 'https://arbiscan.io/'
     contracts:
       cUSDTv3: '0xd98Be00b5D27fc98112BdE293e487f8D4cA57d07'
-      cUSDTv3 Implementation: '0xdA7BC6f56C4172059a209440Fcc1ccCC32fa4c32'
+      cUSDTv3 Implementation: '0x59E70c89Eed1aca15E9618779537eA9254216c6B'
       cUSDTv3 Ext: '0x5F5406b32ca3Da65e40978190C88B9809A95c6Ba'
       Configurator: '0xb21b06D71c75973babdE35b49fFDAc3F82Ad3775'
       Configurator Implementation: '0x8495AF03fb797E2965bCB42Cb0693e1c15614798'
@@ -2207,14 +2207,14 @@ deployments:
         Price Feed: '0xDB98056FecFff59D032aB628337A4887110df3dB'
       tBTC:
         address: '0x6c84a8f1c29108F47a79964b5Fe888D4f4D0dE40'
-        Borrow CF: '80.0%'
-        Borrow CF Raw: '800000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '85.0%'
         Liquidation CF Raw: '850000000000000000'
         Liquidation Penalty: '10.00%'
         Liquidation Penalty Raw: '900000000000000000'
-        Supply Cap: '3'
-        Supply Cap Raw: '3000000000000000000'
+        Supply Cap: '0'
+        Supply Cap Raw: '0'
         Price Feed: '0xE808488e8627F6531bA79a13A9E0271B39abEb1C'
       tETH:
         address: '0xd09ACb80C1E8f2291862c4978A008791c9167003'
@@ -2351,7 +2351,7 @@ deployments:
     blockscan_origin: 'https://lineascan.build/'
     contracts:
       cUSDCv3: '0x8D38A3d6B3c3B7d96D6536DA7Eef94A9d7dbC991'
-      cUSDCv3 Implementation: '0xA27483387D1Fe437E786cC0563A8AD527145526c'
+      cUSDCv3 Implementation: '0x3aA1E360C07361AfBdD8082b80eEa096d1086A47'
       cUSDCv3 Ext: '0xBC7B80c97b560e83A229a6417Ed4fC2d75Fc1209'
       Configurator: '0x970FfD8E335B8fa4cd5c869c7caC3a90671d5Dc3'
       Configurator Implementation: '0xdB7EdFa090061D9367CbEAF6bE16ECbDE596676C'
@@ -2367,8 +2367,8 @@ deployments:
         Price Feed: '0xAADAa473C1bDF7317ec07c915680Af29DeBfdCb5'
       WETH:
         address: '0xe5D7C2a44FfDDf6b295A15c148167daaAf5Cf34f'
-        Borrow CF: '42.0%'
-        Borrow CF Raw: '420000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '90.0%'
         Liquidation CF Raw: '900000000000000000'
         Liquidation Penalty: '5.00%'
@@ -2378,8 +2378,8 @@ deployments:
         Price Feed: '0x3c6Cd9Cc7c7a4c2Cf5a82734CD249D7D593354dA'
       wstETH:
         address: '0xB5beDd42000b71FddE22D3eE8a79Bd49A568fC8F'
-        Borrow CF: '41.0%'
-        Borrow CF Raw: '410000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '87.0%'
         Liquidation CF Raw: '870000000000000000'
         Liquidation Penalty: '5.00%'
@@ -2389,8 +2389,8 @@ deployments:
         Price Feed: '0x0746928E47f858944D189996829Ca711f64461a7'
       WBTC:
         address: '0x3aAB2285ddcDdaD8edf438C1bAB47e1a9D05a9b4'
-        Borrow CF: '40.0%'
-        Borrow CF Raw: '400000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '85.0%'
         Liquidation CF Raw: '850000000000000000'
         Liquidation Penalty: '10.00%'
@@ -2403,7 +2403,7 @@ deployments:
     blockscan_origin: 'https://lineascan.build/'
     contracts:
       cWETHv3: '0x60F2058379716A64a7A5d29219397e79bC552194'
-      cWETHv3 Implementation: '0x3Bbc6ef751b773454cDCD1e492c99e691697FD81'
+      cWETHv3 Implementation: '0x3510d3b38A2EF3F7A12cB69bA6F3dc9C6a1971a3'
       cWETHv3 Ext: '0x78eE842Bf092CaAa68dE542A8b1d1BF337EAD33F'
       Configurator: '0x970FfD8E335B8fa4cd5c869c7caC3a90671d5Dc3'
       Configurator Implementation: '0xdB7EdFa090061D9367CbEAF6bE16ECbDE596676C'
@@ -2419,8 +2419,8 @@ deployments:
         Price Feed: '0xc4A9fFF2152fe11FBB40F059100ce1271a330C51'
       ezETH:
         address: '0x2416092f143378750bb29b79eD961ab195CcEea5'
-        Borrow CF: '90.0%'
-        Borrow CF Raw: '900000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '93.0%'
         Liquidation CF Raw: '930000000000000000'
         Liquidation Penalty: '6.00%'
@@ -2430,8 +2430,8 @@ deployments:
         Price Feed: '0x13933885C9A392Ce73f396707EC61f30a8b05e37'
       wstETH:
         address: '0xB5beDd42000b71FddE22D3eE8a79Bd49A568fC8F'
-        Borrow CF: '45.0%'
-        Borrow CF Raw: '450000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '93.0%'
         Liquidation CF Raw: '930000000000000000'
         Liquidation Penalty: '3.00%'
@@ -2441,8 +2441,8 @@ deployments:
         Price Feed: '0xF1cEe2A82Cc42246c8C38253f118AbB6cAAd715B'
       WBTC:
         address: '0x3aAB2285ddcDdaD8edf438C1bAB47e1a9D05a9b4'
-        Borrow CF: '40.0%'
-        Borrow CF Raw: '400000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '85.0%'
         Liquidation CF Raw: '850000000000000000'
         Liquidation Penalty: '10.00%'
@@ -2452,8 +2452,8 @@ deployments:
         Price Feed: '0xA2699232B341881B1Ed85d91592b7c259E029aCf'
       weETH:
         address: '0x1Bf74C010E6320bab11e2e5A532b5AC15e0b8aA6'
-        Borrow CF: '45.0%'
-        Borrow CF Raw: '450000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
         Liquidation CF: '93.0%'
         Liquidation CF Raw: '930000000000000000'
         Liquidation Penalty: '4.00%'
@@ -2471,13 +2471,13 @@ deployments:
         Liquidation Penalty Raw: '960000000000000000'
         Supply Cap: '0'
         Supply Cap Raw: '0'
-        Price Feed: '0x8D50B433C0Dcf3636c29695122464Df5deb37eDc'
+        Price Feed: '0x9feAc5a70435ef209F4013D46945AC1d4cba9397'
   Scroll - USDC Base:
     tab_text: Scroll USDC
     blockscan_origin: 'https://scrollscan.com/'
     contracts:
       cUSDCv3: '0xB2f97c1Bd3bf02f5e74d13f02E3e26F93D77CE44'
-      cUSDCv3 Implementation: '0x033A4d650C99261A25eF0f8Ac89dE9E55E1950Bf'
+      cUSDCv3 Implementation: '0x4CbB1ff10D8Ec07939052A9104F025DCA87e111c'
       cUSDCv3 Ext: '0x987Fddf251FC26Cbf29Ea76666058EddAa14230D'
       Configurator: '0xECAB0bEEa3e5DEa0c35d3E69468EAC20098032D7'
       Configurator Implementation: '0x77831F8997De34ead958DA207e43e4be70771C79'
@@ -2492,10 +2492,10 @@ deployments:
         Price Feed: '0x43d12Fb3AfCAd5347fA764EeAB105478337b7200'
       WETH:
         address: '0x5300000000000000000000000000000000000004'
-        Borrow CF: '40.0%'
-        Borrow CF Raw: '400000000000000000'
-        Liquidation CF: '85.0%'
-        Liquidation CF Raw: '850000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
+        Liquidation CF: '0.5%'
+        Liquidation CF Raw: '5000000000000000'
         Liquidation Penalty: '20.00%'
         Liquidation Penalty Raw: '800000000000000000'
         Supply Cap: '0'
@@ -2503,10 +2503,10 @@ deployments:
         Price Feed: '0x6bF14CB0A831078629D993FDeBcB182b21A8774C'
       wstETH:
         address: '0xf610A9dfB7C89644979b4A0f27063E9e7d7Cda32'
-        Borrow CF: '32.0%'
-        Borrow CF Raw: '320000000000000000'
-        Liquidation CF: '80.0%'
-        Liquidation CF Raw: '800000000000000000'
+        Borrow CF: '0.0%'
+        Borrow CF Raw: '0'
+        Liquidation CF: '0.5%'
+        Liquidation CF Raw: '5000000000000000'
         Liquidation Penalty: '30.00%'
         Liquidation Penalty Raw: '700000000000000000'
         Supply Cap: '0'
@@ -2630,7 +2630,7 @@ The network deployment artifacts with contract addresses are available in the [C
 The v3 proxy is the only address to be used to interact with a Compound III instance. It is the first address listed in each of the tabs below. To generate the proper [Comet Interface ABI](/public/files/comet-interface-abi-98f438b.json){:target="_blank"} (`CometInterface.sol`), compile the Comet project using `yarn compile`.
 
 <br />
-> **Note:** The deployment data shown below is sourced from the [compound-docs-aggregator](https://github.com/woof-software/compound-docs-aggregator){:target="_blank"} repository. Data collected on: **2026-09-16 15:56:48.594 UTC**.
+> **Note:** The deployment data shown below is sourced from the [compound-docs-aggregator](https://github.com/woof-software/compound-docs-aggregator){:target="_blank"} repository. Data collected on: **2026-11-27 20:34:20.025 UTC**.
 
 <div id="networks-widget-container"></div>
 
