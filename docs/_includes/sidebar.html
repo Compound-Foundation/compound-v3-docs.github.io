@@ -9,6 +9,14 @@
     line-height: 16px;
     font-weight: 500;
     box-sizing: border-box;
+    overflow-y: auto;
+  }
+
+  /* The pinned sidebar ends at the bottom of the window, so the whole list can be scrolled to */
+  .sidebar.fixed {
+    top: 80px; /* Set in header.html */
+    bottom: 0;
+    height: auto;
   }
 
   .sidebar .container {
@@ -132,6 +140,20 @@
       const header = document.getElementById('header');
       const nav = document.getElementById('nav');
 
+      /* Scroll the sidebar, not the page, until the button is visible */
+      function revealSidebarButton(button) {
+        const sidebar = document.getElementById('sidebar');
+        const box = sidebar.getBoundingClientRect();
+        const item = button.getBoundingClientRect();
+        const bottom = Math.min(box.bottom, window.innerHeight);
+
+        if (item.top < box.top) {
+          sidebar.scrollTop -= box.top - item.top;
+        } else if (item.bottom > bottom) {
+          sidebar.scrollTop += item.bottom - bottom;
+        }
+      }
+
       function updateActiveSidebarButton(e) {
         /* Find the button that should be active at the present scroll height */
         const offset = header.getBoundingClientRect().height + nav.getBoundingClientRect().height;
@@ -150,6 +172,9 @@
           sidebarButtons.forEach(b => b.classList.remove(active));
           sidebarButtons[shouldBeActiveNowIndex].classList.add(active);
         }
+
+        /* Also needed when the button stays the same, because pinning the sidebar resizes it */
+        revealSidebarButton(sidebarButtons[shouldBeActiveNowIndex]);
       }
 
       /* update the active sidebar button on page scroll event */
