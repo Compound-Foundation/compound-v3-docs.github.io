@@ -9,6 +9,14 @@
     line-height: 16px;
     font-weight: 500;
     box-sizing: border-box;
+    overflow-y: auto;
+  }
+
+  /* The pinned sidebar ends at the bottom of the window, so the whole list can be scrolled to */
+  .sidebar.fixed {
+    top: 80px; /* Set in header.html */
+    bottom: 0;
+    height: auto;
   }
 
   .sidebar .container {
@@ -105,17 +113,46 @@
       const sectionHeaderIds = Object.keys(sidebarNavData);
       const sidebarButtons = document.getElementsByName('sidebar-button');
 
-      const parentTopDistances = [];
+      let parentTopDistances = [];
 
-      sectionHeaderIds.forEach((id, i) => {
-        const sectionHeader = document.getElementById(id);
-        parentTopDistances.push(sectionHeader.offsetTop - scrollPaddingTop);
-      });
-      parentTopDistances[0] = -Infinity;
+      function measureSections() {
+        parentTopDistances = sectionHeaderIds.map((id) => {
+          const sectionHeader = document.getElementById(id);
+          return sectionHeader.offsetTop - scrollPaddingTop;
+        });
+        parentTopDistances[0] = -Infinity;
+      }
+
+      /* Open the dropdown that contains the linked section */
+      function openLinkedDropdown() {
+        const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
+        const dropdown = target && target.closest('details');
+        if (dropdown && !dropdown.open) {
+          dropdown.open = true;
+          target.scrollIntoView();
+        }
+      }
+
+      openLinkedDropdown();
+      measureSections();
 
       /* use these to dynamically get and add the px offest from the top of the page */
       const header = document.getElementById('header');
       const nav = document.getElementById('nav');
+
+      /* Scroll the sidebar, not the page, until the button is visible */
+      function revealSidebarButton(button) {
+        const sidebar = document.getElementById('sidebar');
+        const box = sidebar.getBoundingClientRect();
+        const item = button.getBoundingClientRect();
+        const bottom = Math.min(box.bottom, window.innerHeight);
+
+        if (item.top < box.top) {
+          sidebar.scrollTop -= box.top - item.top;
+        } else if (item.bottom > bottom) {
+          sidebar.scrollTop += item.bottom - bottom;
+        }
+      }
 
       function updateActiveSidebarButton(e) {
         /* Find the button that should be active at the present scroll height */
@@ -135,10 +172,21 @@
           sidebarButtons.forEach(b => b.classList.remove(active));
           sidebarButtons[shouldBeActiveNowIndex].classList.add(active);
         }
+
+        /* Also needed when the button stays the same, because pinning the sidebar resizes it */
+        revealSidebarButton(sidebarButtons[shouldBeActiveNowIndex]);
       }
 
       /* update the active sidebar button on page scroll event */
       window.addEventListener('scroll', updateActiveSidebarButton);
+
+      /* opening or closing a dropdown moves the sections below it */
+      document.addEventListener('toggle', () => {
+        measureSections();
+        updateActiveSidebarButton();
+      }, true);
+
+      window.addEventListener('hashchange', openLinkedDropdown);
 
       /* update the active sidebar button on page load */
       updateActiveSidebarButton();
